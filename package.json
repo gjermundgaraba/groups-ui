@@ -47,7 +47,7 @@
     "react-router-dom": "^6.11.1",
     "remeda": "^1.14.0",
     "valtio": "^1.10.5",
-    "zod": "^3.20.2"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@babel/core": "^7.21.8",
