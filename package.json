@@ -88,7 +88,7 @@
     "storybook-addon-react-router-v6": "^0.3.6",
     "ts-proto": "^1.147.1",
     "typescript": "^5.0.4",
-    "vite": "^4.3.5",
+    "vite": "^6.4.5",
     "vite-plugin-checker": "^0.6.0",
     "vite-plugin-fonts": "^0.7.0",
     "vite-plugin-svgr": "^3.2.0",
